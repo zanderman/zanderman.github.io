@@ -8,11 +8,11 @@ layout: base
 <div class="media-block flex-container" style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 10px;">
 <img src="https://raw.githubusercontent.com/zanderman/vitae/master/headshot.png" alt="Description" style="width: 300px; height: auto; border-radius: 15px;">
 <div>
-<h1 style="margin-bottom: 0px;">Alexander DeRieux</h1>
+<h1 style="margin-bottom: 0px;">Alexander DeRieux, Ph.D.</h1>
 <h3 style="margin-bottom: 5px;">:atom_symbol: :brain: Quantum AI <span markdown="1">$$\{$$ Scientist, Engineer, Developer $$\}$$</span></h3>
-<h4>:man_teacher: :turkey: Ph.D. Candidate @ Virginia Tech</h4>
+<h4>:man_teacher: :turkey: Ph.D. @ Virginia Tech</h4>
 
-<p>Ph.D. candidate and industry professional with research experience in quantum computing, machine learning, software engineering, space systems, game theory, and wireless communications. Interested in designing quantum-native artificial intelligence systems that naturally leverage uniquely quantum properties to facilitate learning and operation within the quantum domain.</p>
+<p>Ph.D. and industry professional with research experience in quantum computing, machine learning, software engineering, space systems, game theory, and wireless communications. Interested in designing quantum-native artificial intelligence systems that naturally leverage uniquely quantum properties to facilitate learning and operation within the quantum domain.</p>
 </div>
 </div>
 
@@ -24,7 +24,7 @@ layout: base
 
 ## Bio
 
-I received my B.S. in Electrical Engineering with honors and my B.S. in Computer Science with honors from Virginia Tech in 2016, and my M.S. in Electrical Engineering in 2022. I am currently a Ph.D. candidate and Bradley Fellow in the Bradley Department of Electrical and Computer Engineering at the Virginia Tech Institute for Advanced Computing. Between 2017 and 2024, I worked as an Electronics Engineer for the U.S. Naval Research Laboratory (NRL) Naval Center for Space Technology (NCST) Space Systems Development Division (SSDD). During this tenure, I researched, designed, and developed space-system technologies in the areas of rocketry, communications, optics, networking, tactical network modeling, surveillance and tracking, software engineering, Positioning, Navigation, and Timing (PNT), and Precise Time and Time Interval (PTTI) theory and applications. My research focuses on designing quantum-native artificial intelligence systems that leverage unique quantum mechanical properties to facilitate learning and operation naturally within the quantum domain.
+I received my B.S. in Electrical Engineering with honors and my B.S. in Computer Science with honors from Virginia Tech in 2016, my M.S. in Electrical Engineering in 2022, and my Ph.D. in Electrical Engineering in 2026. Between 2017 and 2024, I worked as an Electronics Engineer for the U.S. Naval Research Laboratory (NRL) Naval Center for Space Technology (NCST) Space Systems Development Division (SSDD). During this tenure, I researched, designed, and developed space-system technologies in the areas of rocketry, communications, optics, networking, tactical network modeling, surveillance and tracking, software engineering, Positioning, Navigation, and Timing (PNT), and Precise Time and Time Interval (PTTI) theory and applications. Between 2021 and 2026, I was a Ph.D. student and Bradley Fellow in the Bradley Department of Electrical and Computer Engineering at the Virginia Tech Institute for Advanced Computing. My research focuses on designing quantum-native artificial intelligence systems that leverage unique quantum mechanical properties to facilitate learning and operation naturally within the quantum domain.
 
 ## Highlighted Publications
 
