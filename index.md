@@ -10,7 +10,7 @@ layout: base
 <div>
 <h1 style="margin-bottom: 0px;">Alexander DeRieux, Ph.D.</h1>
 <h3 style="margin-bottom: 5px;">:atom_symbol: :brain: Quantum AI <span markdown="1">$$\{$$ Scientist, Engineer, Developer $$\}$$</span></h3>
-<h4>:man_teacher: :turkey: Ph.D. @ Virginia Tech</h4>
+<h4>:man_teacher: :turkey: Virginia Tech Institute for Advanced Computing </h4>
 
 <p>Ph.D. and industry professional with research experience in quantum computing, machine learning, software engineering, space systems, game theory, and wireless communications. Interested in designing quantum-native artificial intelligence systems that naturally leverage uniquely quantum properties to facilitate learning and operation within the quantum domain.</p>
 </div>
